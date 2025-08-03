@@ -1,0 +1,11 @@
+.crew-img {
+    width: 26%;
+}
+
+.content-dots a:nth-child(2) i{
+      color: white;
+}
+
+.content-dots a:nth-child(1) i{
+     color: #686868;
+}
